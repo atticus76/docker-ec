@@ -1,6 +1,8 @@
 # Regex Repl
 
-A simple C++ program which creates a series of regular expression classes which can be simplified. Supports toString() methods
+A simple C++ program which creates a series of regular expression classes which can be simplified. Supports toString() methods,
+parses simple regular expressions, simplifying those expressions if desired, matches regular expressions to strings and allows
+the user to create and store regular expressions and construct new expressions from those old ones.
 
 ## Prerequisites & Installation
 
