@@ -7,8 +7,9 @@ the user to create and store regular expressions and construct new expressions f
 ## Prerequisites & Installation
 
 The source code may be directly compiled with your preferred C++ compiler. Ensure you compile it using the C++17 standard. Alternatively,
-the compiled executable exists in a Docker image. If you have Docker installed on your computer, you can pull and run the image in
-interactive mode to interact with the terminal of the running container's virtual machine.
+the compiled executable exists in a Docker image ([Docker repository](https://hub.docker.com/repository/docker/atticus76/docker-ec/general)).
+If you have Docker installed on your computer, you can pull and run the image in interactive mode to interact with the terminal of the running 
+container's virtual machine.
 
 ```bash
 docker pull atticus76/docker-ec:latest
